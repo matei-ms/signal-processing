@@ -6,7 +6,7 @@ fig.suptitle('Exercițiul 1')
 
 B = 1
 # pentru ca functia reconstruita sa arate corect fs >= 2B
-# pentru B < 0.5 toate graficele arata corect
+# pentru B <= 0.5 toate graficele arata corect
 
 t = np.linspace(-3, 3, 1000)
 x = np.sinc(B * t) ** 2 # sinc(x) = sin(pix) / pix
