@@ -15,4 +15,4 @@ sd.wait()
 sd.play(s3, fs)
 sd.wait()
 
-# pentru s1 si s3 e doar liniste; s3 este FOARTE high-pitched
+# pentru s1 si s3 e doar liniste; s2 este FOARTE high-pitched

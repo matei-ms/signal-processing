@@ -30,6 +30,14 @@ Ns = [128, 256, 512, 1024, 2048, 4096, 8192]
 
 timpi = {'DFT': [], 'FFT': [], 'numpy.fft': []}
 
+'''
+fs = 128
+t = np.arange(0, 1, 1 / fs)
+x = np.sin(2 * np.pi * 5 * t)
+
+print(np.allclose(fft(x), dft(x)))
+'''
+
 for N in Ns:
     fs = N
     t = np.arange(0, 1, 1 / fs)
